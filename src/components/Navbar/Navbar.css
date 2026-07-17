@@ -1,0 +1,173 @@
+:root{
+--primary:#0B1F3A;
+--gold:#D4AF37;
+}
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+padding:14px 0;
+transition:.35s;
+background:transparent;
+}
+
+.navbar.scrolled{
+background:#fff;
+box-shadow:0 8px 30px rgba(0,0,0,.08);
+}
+
+.navbar-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:14px;
+text-decoration:none;
+}
+
+.logo-placeholder{
+width:100px;
+height:66px;
+background:var(--primary);
+border-radius:14px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:700;
+color:#fff;
+font-size:20px;
+flex-shrink:0;
+}
+
+.logo-text h2{
+margin:0;
+font-size:26px;
+line-height:1.1;
+color:var(--primary);
+}
+
+.logo-text span{color:var(--gold);}
+.logo-text p{
+margin-top:4px;
+font-size:11px;
+color:#666;
+white-space:nowrap;
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:34px;
+}
+
+.nav-links a{
+text-decoration:none;
+font-weight:600;
+color:#222;
+position:relative;
+}
+
+.nav-links a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-6px;
+width:0;
+height:2px;
+background:var(--gold);
+transition:.3s;
+}
+
+.nav-links a:hover::after{
+width:100%;
+}
+
+.consult-btn{
+padding:14px 22px;
+border:none;
+border-radius:10px;
+background:var(--gold);
+color:#fff;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.consult-btn:hover{
+background:var(--primary);
+}
+
+.mobile-btn{display:none;}
+
+.menu-btn{
+display:none;
+background:none;
+border:none;
+font-size:28px;
+cursor:pointer;
+color:var(--primary);
+}
+
+@media (max-width:992px){
+
+.logo-text h2{font-size:22px;}
+.logo-text p{font-size:10px;}
+.nav-links{gap:20px;}
+.desktop-btn{display:none;}
+}
+
+@media (max-width:768px){
+
+.logo-text p{display:none;}
+.logo-text h2{font-size:20px;}
+.logo-placeholder{
+width:48px;
+height:48px;
+font-size:18px;
+}
+
+.menu-btn{
+display:block;
+z-index:1002;
+}
+
+.desktop-btn{
+display:none;
+}
+
+.nav-links{
+position:fixed;
+top:0;
+right:-100%;
+width:280px;
+height:100vh;
+background:#fff;
+box-shadow:-10px 0 30px rgba(0,0,0,.08);
+display:flex;
+flex-direction:column;
+justify-content:center;
+gap:30px;
+transition:.35s;
+}
+
+.nav-links.active{
+right:0;
+}
+
+.nav-links a{
+font-size:18px;
+}
+
+.mobile-btn{
+display:block;
+margin-top:20px;
+}
+}

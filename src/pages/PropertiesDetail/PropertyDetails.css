@@ -1,0 +1,291 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* =========================
+   COMMON
+========================= */
+
+.pd-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.property-details {
+  background: #f7f8fb;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.pd-hero {
+  padding: 140px 0 70px;
+}
+
+.pd-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+}
+
+.pd-gallery img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.pd-tag {
+  display: inline-block;
+  background: #d4af37;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 30px;
+}
+
+.pd-summary h1 {
+  color: #0b1f3a;
+}
+
+.pd-location {
+  color: #666;
+}
+
+.pd-summary h2 {
+  color: #0b1f3a;
+  font-size: 34px;
+}
+
+/* =========================
+   SPECIFICATIONS
+========================= */
+
+.pd-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.pd-spec-grid div {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.pd-action-btns {
+  display: flex;
+  gap: 15px;
+}
+
+.pd-action-btns a {
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  background: #0b1f3a;
+  color: #fff;
+  transition: .3s;
+}
+
+.pd-action-btns a:hover {
+  background: #d4af37;
+}
+
+.pd-wa {
+  background: #25d366 !important;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.pd-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 35px;
+  padding-bottom: 80px;
+}
+
+.pd-left h2 {
+  color: #0b1f3a;
+  margin-top: 35px;
+}
+
+/* =========================
+   HIGHLIGHTS
+========================= */
+
+.pd-highlights,
+.pd-amenities {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.pd-highlights div,
+.pd-amenities div {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* =========================
+   LOAN BOX
+========================= */
+
+.pd-loan-box {
+  background: #0b1f3a;
+  color: #fff;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.pd-loan-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #d4af37;
+  color: #fff;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* =========================
+   MAP
+========================= */
+
+.pd-map {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.pd-contact-card {
+  position: sticky;
+  top: 100px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.pd-contact-card input,
+.pd-contact-card textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.pd-contact-card button {
+  width: 100%;
+  padding: 14px;
+  background: #0b1f3a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pd-contact-card button:hover {
+  background: #d4af37;
+}
+
+/* =========================
+   SIMILAR PROPERTIES
+========================= */
+
+.pd-similar {
+  padding: 70px 0;
+  background: white;
+}
+
+.pd-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.pd-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+}
+
+.pd-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.pd-card h3,
+.pd-card p {
+  padding: 0 15px;
+}
+
+.pd-card a {
+  display: inline-block;
+  margin: 15px;
+  background: #0b1f3a;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.pd-card a:hover {
+  background: #d4af37;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+
+  .pd-hero-grid,
+  .pd-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .pd-spec-grid,
+  .pd-highlights,
+  .pd-amenities,
+  .pd-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-gallery img {
+    height: 300px;
+  }
+
+  .pd-action-btns {
+    flex-direction: column;
+  }
+}

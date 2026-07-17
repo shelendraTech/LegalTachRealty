@@ -1,0 +1,85 @@
+.chat-fab {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 65px;
+  height: 65px;
+  border: none;
+  border-radius: 50%;
+  background: #0b1f3a;
+  color: #fff;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  transition: 0.3s;
+}
+.chat-fab:hover {
+  background: #d4af37;
+  transform: scale(1.08);
+}
+.chat-popup {
+  position: fixed;
+  right: 25px;
+  bottom: 105px;
+  width: 360px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  padding: 24px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: 0.3s;
+  z-index: 9999;
+}
+.chat-popup.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.popup-header h3 {
+  margin: 0;
+  color: #0b1f3a;
+}
+.popup-header p {
+  margin: 8px 0 20px;
+  color: #666;
+  font-size: 14px;
+}
+.chat-popup input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+.chat-popup input:focus {
+  border-color: #d4af37;
+}
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #d4af37;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.submit-btn:hover {
+  background: #0b1f3a;
+}
+@media (max-width: 480px) {
+  .chat-popup {
+    width: calc(100% - 30px);
+    right: 15px;
+    bottom: 90px;
+  }
+  .chat-fab {
+    right: 15px;
+    bottom: 15px;
+  }
+}

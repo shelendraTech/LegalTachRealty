@@ -1,0 +1,20 @@
+.contact-hero{padding:160px 0 90px;background:linear-gradient(rgba(11,31,58,.88),rgba(11,31,58,.88)),url("/src/assets/images/hero.jpg") center/cover;color:#fff;text-align:center}
+.contact-hero span{color:#D4AF37;font-weight:700;letter-spacing:2px}
+.contact-hero h1{font-size:54px;margin:20px auto}
+.contact-hero p{font-size:20px;color:#d7d7d7}
+.contact-section{padding:100px 0;background:#f8f9fa}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.contact-info h2,.contact-form h2{color:#0B1F3A;margin-bottom:15px}
+.contact-info>p{color:#666;line-height:1.8;margin-bottom:30px}
+.info-card{display:flex;gap:18px;align-items:center;background:#fff;padding:20px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,.06);margin-bottom:18px}
+.info-card svg{width:56px;height:56px;padding:16px;background:#0B1F3A;color:#D4AF37;border-radius:14px}
+.whatsapp-btn{display:flex;justify-content:center;align-items:center;gap:10px;background:#25D366;color:#fff;text-decoration:none;padding:16px;border-radius:14px;font-weight:600;margin:25px 0}
+.map-box{height:240px;background:#e9eef5;border:2px dashed #bcc6d4;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.contact-form{background:#fff;padding:35px;border-radius:22px;box-shadow:0 15px 35px rgba(0,0,0,.08)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:16px;margin-bottom:18px;border:1px solid #ddd;border-radius:12px;outline:none;font-family:inherit}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:#D4AF37}
+.contact-form button{width:100%;padding:16px;background:#0B1F3A;color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:600;cursor:pointer}
+.contact-form button:hover{background:#D4AF37}
+@media(max-width:992px){.contact-grid{grid-template-columns:1fr}}
+@media(max-width:576px){.contact-hero{padding:130px 0 70px}.contact-hero h1{font-size:34px}.row{grid-template-columns:1fr}.contact-form{padding:24px}}
