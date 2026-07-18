@@ -1,0 +1,211 @@
+.consult-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+  animation: fadeIn 0.3s ease;
+}
+
+.consult-modal {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 35px;
+  position: relative;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+  animation: popup 0.35s ease;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.consult-close {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  color: #666;
+  transition: 0.3s;
+}
+
+.consult-close:hover {
+  color: #d4af37;
+  transform: rotate(90deg);
+}
+
+.consult-modal h2 {
+  margin: 0;
+  text-align: center;
+  color: #0b2341;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.consult-subtitle {
+  text-align: center;
+  color: #777;
+  margin: 10px 0 30px;
+  font-size: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  color: #0b2341;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  transition: 0.3s;
+  outline: none;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+.form-group span {
+  color: #e53935;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.consult-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0b2341, #173b67);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.consult-btn:hover {
+  background: linear-gradient(135deg, #d4af37, #f1c95a);
+  color: #0b2341;
+  transform: translateY(-2px);
+}
+
+.consult-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.success-box {
+  text-align: center;
+  padding: 35px 20px;
+  border-radius: 12px;
+  background: #f3fff4;
+  color: #0a7d30;
+  font-size: 22px;
+  font-weight: 600;
+  border: 2px solid #ccefd4;
+}
+
+@keyframes popup {
+  from {
+    opacity: 0;
+    transform: scale(0.85) translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.consult-modal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.consult-modal::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 10px;
+}
+
+.consult-modal::-webkit-scrollbar-track {
+  background: #eee;
+}
+
+@media (max-width: 768px) {
+  .consult-modal {
+    padding: 25px;
+  }
+
+  .consult-modal h2 {
+    font-size: 24px;
+  }
+
+  .consult-subtitle {
+    font-size: 14px;
+  }
+
+  .consult-btn {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .consult-modal {
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .consult-modal h2 {
+    font-size: 22px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 12px;
+  }
+
+  .consult-btn {
+    padding: 14px;
+  }
+}
