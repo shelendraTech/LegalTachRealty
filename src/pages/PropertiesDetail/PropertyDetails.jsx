@@ -17,7 +17,7 @@ const properties = [
     price: "₹55 Lakh",
     city: "Lucknow",
     location: "Gomti Nagar",
-    image: "/src/assets/images/property-1.jpg",
+    image: "/images/property-1.jpg",
     area: "2000 Sq.ft",
     dimensions: "40 x 50 ft",
     facing: "East",

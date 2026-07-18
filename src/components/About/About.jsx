@@ -8,7 +8,7 @@ function About() {
     <section className="about" id="about">
       <div className="container about-container">
         <div className="about-image">
-          <img src="/src/assets/images/hero.jpg" alt="LegalTech Realty" />
+          <img src="/images/hero.jpg" alt="LegalTech Realty" />
           <div className="experience-card">
             <h2>3+</h2>
             <p>Years of Professional Experience</p>

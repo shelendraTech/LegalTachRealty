@@ -13,7 +13,7 @@ const team = [
     dept: "Technology & Digital Strategy",
     city: "Lucknow",
     exp: "3+ Years",
-    image: "/src/assets/images/founder.jpeg",
+    image: "/images/founder.jpeg",
   },
   {
     name: "Aditya Singh",
@@ -21,7 +21,7 @@ const team = [
     dept: "Legal Affairs & Documentation",
     city: "Lucknow",
     exp: "5+ Years",
-    image: "/src/assets/images/cofounder.jpg",
+    image: "/images/cofounder.jpg",
   },
   {
     name: "Rahul Verma",
@@ -29,7 +29,7 @@ const team = [
     dept: "Residential & Commercial",
     city: "Lucknow",
     exp: "6+ Years",
-    image: "/src/assets/images/teammale.jpg",
+    image: "/images/teammale.jpg",
   },
   {
     name: "Ankit Singh",
@@ -37,7 +37,7 @@ const team = [
     dept: "Land & Plot Specialist",
     city: "Gorakhpur",
     exp: "4+ Years",
-    image: "/src/assets/images/teammale.jpg",
+    image: "/images/teammale.jpg",
   },
   {
     name: "Priya Mishra",
@@ -45,7 +45,7 @@ const team = [
     dept: "Customer Relationship",
     city: "Deoria",
     exp: "3+ Years",
-    image: "/src/assets/images/teamfemale.jpg",
+    image: "/images/teamfemale.jpg",
   },
   {
     name: "Amit Yadav",
@@ -53,7 +53,7 @@ const team = [
     dept: "Property Documentation",
     city: "Lucknow",
     exp: "5+ Years",
-    image: "/src/assets/images/teammale.jpg",
+    image: "/images/teammale.jpg",
   },
 ];
 

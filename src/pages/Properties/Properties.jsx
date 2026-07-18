@@ -3,16 +3,16 @@ import "./Properties.css";
 import { FaMapMarkerAlt, FaHeart } from "react-icons/fa";
 
 const properties=[
-{id:1,title:"Luxury Residential Plot",city:"Lucknow",location:"Gomti Nagar",price:"₹55 Lakh",area:"2000 Sq.ft",type:"Residential Plot",img:"/src/assets/images/property-1.jpg"},
-{id:2,title:"Premium Villa",city:"Lucknow",location:"Shaheed Path",price:"₹1.45 Cr",area:"3200 Sq.ft",type:"Villa",img:"/src/assets/images/property-2.jpg"},
-{id:3,title:"Commercial Plot",city:"Lucknow",location:"Sultanpur Road",price:"₹92 Lakh",area:"2500 Sq.ft",type:"Commercial",img:"/src/assets/images/property-3.jpg"},
-{id:4,title:"Farm Land",city:"Lucknow",location:"Mohanlalganj",price:"₹38 Lakh",area:"5000 Sq.ft",type:"Agricultural",img:"/src/assets/images/property-4.jpg"},
-{id:5,title:"Residential Plot",city:"Gorakhpur",location:"Medical Road",price:"₹34 Lakh",area:"1800 Sq.ft",type:"Residential Plot",img:"/src/assets/images/property-5.jpg"},
-{id:6,title:"Commercial Shop",city:"Gorakhpur",location:"Golghar",price:"₹72 Lakh",area:"1200 Sq.ft",type:"Commercial",img:"/src/assets/images/property-6.jpg"},
-{id:7,title:"Independent House",city:"Gorakhpur",location:"Taramandal",price:"₹84 Lakh",area:"2200 Sq.ft",type:"House",img:"/src/assets/images/property-7.jpg"},
-{id:8,title:"Residential Plot",city:"Deoria",location:"Civil Lines",price:"₹24 Lakh",area:"1600 Sq.ft",type:"Residential Plot",img:"/src/assets/images/property-8.jpg"},
-{id:9,title:"Agricultural Land",city:"Deoria",location:"Bhatni Road",price:"₹18 Lakh",area:"7000 Sq.ft",type:"Agricultural",img:"/src/assets/images/property-9.jpg"},
-{id:10,title:"Corner Plot",city:"Deoria",location:"Rudrapur Road",price:"₹29 Lakh",area:"2100 Sq.ft",type:"Residential Plot",img:"/src/assets/images/corner.webp"},
+{id:1,title:"Luxury Residential Plot",city:"Lucknow",location:"Gomti Nagar",price:"₹55 Lakh",area:"2000 Sq.ft",type:"Residential Plot",img:"/images/property-1.jpg"},
+{id:2,title:"Premium Villa",city:"Lucknow",location:"Shaheed Path",price:"₹1.45 Cr",area:"3200 Sq.ft",type:"Villa",img:"/images/property-2.jpg"},
+{id:3,title:"Commercial Plot",city:"Lucknow",location:"Sultanpur Road",price:"₹92 Lakh",area:"2500 Sq.ft",type:"Commercial",img:"/images/property-3.jpg"},
+{id:4,title:"Farm Land",city:"Lucknow",location:"Mohanlalganj",price:"₹38 Lakh",area:"5000 Sq.ft",type:"Agricultural",img:"/images/property-4.jpg"},
+{id:5,title:"Residential Plot",city:"Gorakhpur",location:"Medical Road",price:"₹34 Lakh",area:"1800 Sq.ft",type:"Residential Plot",img:"/images/property-5.jpg"},
+{id:6,title:"Commercial Shop",city:"Gorakhpur",location:"Golghar",price:"₹72 Lakh",area:"1200 Sq.ft",type:"Commercial",img:"/images/property-6.jpg"},
+{id:7,title:"Independent House",city:"Gorakhpur",location:"Taramandal",price:"₹84 Lakh",area:"2200 Sq.ft",type:"House",img:"/images/property-7.jpg"},
+{id:8,title:"Residential Plot",city:"Deoria",location:"Civil Lines",price:"₹24 Lakh",area:"1600 Sq.ft",type:"Residential Plot",img:"/images/property-8.jpg"},
+{id:9,title:"Agricultural Land",city:"Deoria",location:"Bhatni Road",price:"₹18 Lakh",area:"7000 Sq.ft",type:"Agricultural",img:"/images/property-9.jpg"},
+{id:10,title:"Corner Plot",city:"Deoria",location:"Rudrapur Road",price:"₹29 Lakh",area:"2100 Sq.ft",type:"Residential Plot",img:"/images/corner.webp"},
 ];
 
 export default function PropertiesPage(){

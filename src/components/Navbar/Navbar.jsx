@@ -22,7 +22,7 @@ export default function Navbar() {
 
         <Link to="/" className="logo">
           <div className="logo-placeholder">
-            <img src="../../../src/assets/images/logo.png" alt="LegalTech Realty Logo" />
+            <img src="/images/logo.png" alt="LegalTech Realty Logo" />
           </div>
 
           <div className="logo-text">

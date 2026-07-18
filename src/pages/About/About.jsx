@@ -18,7 +18,7 @@ export default function AboutPage() {
         <div className="container about-grid">
           <div className="about-image">
             <img
-              src="/src/assets/images/about.png"
+              src="/images/about.png"
               alt="LegalTech Realty"
             />
           </div>

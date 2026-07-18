@@ -8,7 +8,7 @@ const leaders = [
     expertise: "Technology & Digital Strategy",
     profession: "Software Developer",
     icon: <FaLaptopCode />,
-    image: "/src/assets/images/founder.jpeg",
+    image: "/images/founder.jpeg",
     quote:
       "Our vision is to transform the real estate experience through technology, transparency and trust. Every client deserves a secure and informed property journey."
   },
@@ -18,7 +18,7 @@ const leaders = [
     expertise: "Legal Affairs & Documentation",
     profession: "Advocate",
     icon: <FaBalanceScale />,
-    image: "/src/assets/images/cofounder.jpg",
+    image: "/images/cofounder.jpg",
     quote:
       "Every property transaction deserves legal clarity. We ensure every deal is verified, transparent and legally secure."
   }

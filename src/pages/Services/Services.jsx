@@ -74,7 +74,7 @@ export default function Services() {
           </div>
 
           <div className="intro-image">
-            <img src="/src/assets/images/servicepage.png" alt="Services" />
+            <img src="/images/servicepage.png" alt="Services" />
           </div>
         </div>
       </section>

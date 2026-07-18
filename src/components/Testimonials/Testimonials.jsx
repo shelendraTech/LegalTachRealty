@@ -3,9 +3,9 @@ import "./Testimonials.css";
 import { FaStar } from "react-icons/fa";
 
 const reviews=[
-{name:"Amit Sharma",role:"Property Buyer",city:"Lucknow",image:"/src/assets/images/client-1.jpg",text:"LegalTech Realty made my property purchase simple and transparent. Every document was verified before the deal."},
-{name:"Priya Verma",role:"Investor",city:"Gorakhpur",image:"/src/assets/images/client-2.jpg",text:"Professional team with excellent legal guidance. I felt confident throughout the investment process."},
-{name:"Rahul Singh",role:"Land Seller",city:"Lucknow",image:"/src/assets/images/client-3.jpg",text:"They found the right buyer quickly and handled the paperwork professionally. Highly recommended."}
+{name:"Amit Sharma",role:"Property Buyer",city:"Lucknow",image:"/images/client-1.jpg",text:"LegalTech Realty made my property purchase simple and transparent. Every document was verified before the deal."},
+{name:"Priya Verma",role:"Investor",city:"Gorakhpur",image:"/images/client-2.jpg",text:"Professional team with excellent legal guidance. I felt confident throughout the investment process."},
+{name:"Rahul Singh",role:"Land Seller",city:"Lucknow",image:"/images/client-3.jpg",text:"They found the right buyer quickly and handled the paperwork professionally. Highly recommended."}
 ];
 
 export default function Testimonials(){
