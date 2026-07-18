@@ -21,7 +21,7 @@ const team = [
     dept: "Legal Affairs & Documentation",
     city: "Lucknow",
     exp: "5+ Years",
-    image: "/images/cofounder.jpg",
+    image: "/images/cofounder.jpeg",
   },
   {
     name: "Rahul Verma",

@@ -23,7 +23,8 @@ export default function Contact() {
               <FaPhoneAlt />
               <div>
                 <h4>Call Us</h4>
-                <p>+91 98765 43210</p>
+                <p>+91 8269865282</p>
+                <p>+91 8953959803</p>
               </div>
             </div>
 

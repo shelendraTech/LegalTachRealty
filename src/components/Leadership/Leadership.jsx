@@ -18,7 +18,7 @@ const leaders = [
     expertise: "Legal Affairs & Documentation",
     profession: "Advocate",
     icon: <FaBalanceScale />,
-    image: "/images/cofounder.jpg",
+    image: "/images/cofounder.jpeg",
     quote:
       "Every property transaction deserves legal clarity. We ensure every deal is verified, transparent and legally secure."
   }
